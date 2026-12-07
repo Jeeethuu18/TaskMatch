@@ -1,0 +1,46 @@
+# Git version control
+.git
+.gitignore
+
+# Environment variables & local secrets
+.env
+.env.*
+frontend/.env
+frontend/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Build artifacts and target output
+target/
+build/
+
+# Frontend dependencies and distribution bundles
+frontend/node_modules/
+frontend/dist/
+frontend/dist-e2e/
+frontend/test-results/
+frontend/playwright-report/
+
+# Local database dumps (must never enter build context)
+backups/
+*.dump
+*.sql.bak
+
+# IDE and Editor configurations
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# Temporary files and system logs
+*.log
+tmp/
+temp/
+.DS_Store
+Thumbs.db
